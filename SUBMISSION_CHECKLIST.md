@@ -37,7 +37,8 @@
 Replace the bracketed fields before submitting:
 
 **Project:** Jobsite Weather Planner  
-**GitHub Pages URL:** [https://YOURNAME.github.io/jobsite-weather-planner/]  
+**GitHub Pages URL:** https://kaylenturley.github.io/Weather-app/  
+**Status:** Pending Pages setup in repository settings; the URL currently returns 404.
 
 **Files uploaded**
 - [ ] `index.html`
