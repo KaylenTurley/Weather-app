@@ -14,3 +14,6 @@ is it all done?
 
 ## 2026-12-07 20:50:43 -07:00
 con you do that
+
+## 2026-12-07 21:06:03 -07:00
+im not sure what you want
