@@ -37,6 +37,33 @@ Thresholds are general educational planning assumptions, not engineering limits.
 
 Responsive, dark field-operations dashboard with high-contrast ratings, concise forecast cards, a Leaflet/ OpenStreetMap location picker, and mobile-friendly stacked panels.
 
+## Build Stages
+
+### Stage 1 — Responsive mockup
+
+- **Build:** Dashboard shell, labeled weather, forecast, activity, and location sections; responsive layout.
+- **Test before continuing:** Confirm every section is labeled and the layout remains readable on a phone-sized viewport.
+
+### Stage 2 — Jobsite map selection
+
+- **Build:** Leaflet map with a draggable marker, map-click selection, device location, and manual coordinate entry.
+- **Test before continuing:** Confirm the map and marker load, clicking or dragging updates coordinates, and a new location refreshes the forecast.
+
+### Stage 3 — Weather retrieval
+
+- **Build:** Open-Meteo current, hourly, and seven-day forecast retrieval with visible loading and error states.
+- **Test before continuing:** Confirm the request succeeds, seven daily cards and hourly conditions display, and failed requests show an error.
+
+### Stage 4 — Weather-based activity ratings
+
+- **Build:** Crane, roofing, and concrete Good/Caution/No-Go ratings with concise reasons and threshold-based colors.
+- **Test before continuing:** Check each activity against the spec thresholds, including boundary values and missing forecast readings.
+
+### Stage 5 — Final interface
+
+- **Build:** Responsive polish, forecast explanations, hourly work-window highlighting, project risk score, and pour-window presentation.
+- **Test before continuing:** Check mobile layout, rating reasons, coordinate and work-hour controls, forecast errors, and browser console.
+
 ## Validation
 
 1. Select a location and confirm coordinates, marker, and forecast all update.
